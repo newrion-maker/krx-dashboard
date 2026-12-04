@@ -1,32 +1,32 @@
 {
   "summary": {
-    "total_amount": 5564405287091.0,
-    "total_str": "5.6조",
-    "theme_amount": 3919099948267.0,
-    "theme_str": "3.9조",
-    "theme_ratio": 70.4,
-    "sector_count": 13,
-    "theme_count": 13,
+    "total_amount": 24048978199956.0,
+    "total_str": "24.0조",
+    "theme_amount": 16502917373444.0,
+    "theme_str": "16.5조",
+    "theme_ratio": 68.6,
+    "sector_count": 10,
+    "theme_count": 10,
     "top60_count": 60
   },
   "sectors": [
     {
       "sector": "시스템반도체",
-      "total_amount": 2830543708000.0,
-      "total_str": "2.8조",
+      "total_amount": 12824869061107.0,
+      "total_str": "12.8조",
       "themes": [
         {
           "theme": "시스템반도체",
-          "total_amount": 2830543708000.0,
-          "total_str": "2.8조",
+          "total_amount": 12824869061107.0,
+          "total_str": "12.8조",
           "count": 2,
           "champion": {
             "ticker": "000660",
             "name": "SK하이닉스",
-            "close": 1424000,
-            "change": 6.51,
-            "amount": 1647892645000.0,
-            "amount_str": "1.6조",
+            "close": 1268000,
+            "change": -5.16,
+            "amount": 7629545506757.0,
+            "amount_str": "7.6조",
             "market": "KOSPI",
             "theme_name": "시스템반도체",
             "sector_name": "시스템반도체",
@@ -39,10 +39,10 @@
             {
               "ticker": "005930",
               "name": "삼성전자",
-              "close": 209750,
-              "change": 4.35,
-              "amount": 1182651063000.0,
-              "amount_str": "1.2조",
+              "close": 190900,
+              "change": -5.02,
+              "amount": 5195323554350.0,
+              "amount_str": "5.2조",
               "market": "KOSPI",
               "theme_name": "시스템반도체",
               "sector_name": "시스템반도체",
@@ -57,21 +57,21 @@
     },
     {
       "sector": "기타/미분류",
-      "total_amount": 1645305338824.0,
-      "total_str": "1.6조",
+      "total_amount": 7546060826512.0,
+      "total_str": "7.5조",
       "themes": [
         {
           "theme": "미분류 종목",
-          "total_amount": 1645305338824.0,
-          "total_str": "1.6조",
-          "count": 36,
+          "total_amount": 7546060826512.0,
+          "total_str": "7.5조",
+          "count": 42,
           "champion": {
             "ticker": "069500",
             "name": "KODEX 200",
-            "close": 89720,
-            "change": 3.25,
-            "amount": 654460955477.0,
-            "amount_str": "6544억",
+            "close": 82330,
+            "change": -5.26,
+            "amount": 2707567303269.0,
+            "amount_str": "2.7조",
             "market": "KOSPI",
             "theme_name": "기타",
             "sector_name": "기타",
@@ -82,27 +82,12 @@
           },
           "stocks": [
             {
-              "ticker": "005935",
-              "name": "삼성전자우",
-              "close": 172700,
-              "change": 4.73,
-              "amount": 280002867950.0,
-              "amount_str": "2800억",
-              "market": "KOSPI",
-              "theme_name": "기타",
-              "sector_name": "기타",
-              "sector": {
-                "theme": "기타",
-                "sector": "기타"
-              }
-            },
-            {
-              "ticker": "271160",
-              "name": "하나에어로",
-              "close": 9350,
-              "change": 19.87,
-              "amount": 110840173675.0,
-              "amount_str": "1108억",
+              "ticker": "252670",
+              "name": "KODEX 200선물인버스2X",
+              "close": 105,
+              "change": 10.53,
+              "amount": 1253914359345.0,
+              "amount_str": "1.3조",
               "market": "KOSDAQ",
               "theme_name": "기타",
               "sector_name": "기타",
@@ -112,27 +97,57 @@
               }
             },
             {
-              "ticker": "006400",
-              "name": "삼성SDI",
-              "close": 483000,
-              "change": 0.94,
-              "amount": 67497582250.0,
-              "amount_str": "674억",
+              "ticker": "005935",
+              "name": "삼성전자우",
+              "close": 158500,
+              "change": -3.88,
+              "amount": 1046478585750.0,
+              "amount_str": "1.0조",
               "market": "KOSPI",
-              "theme_name": "2차전지(전고체)",
-              "sector_name": "2차전지(전고체)",
+              "theme_name": "기타",
+              "sector_name": "기타",
               "sector": {
-                "theme": "2차전지(전고체)",
-                "sector": "2차전지(전고체)"
+                "theme": "기타",
+                "sector": "기타"
+              }
+            },
+            {
+              "ticker": "0197X0",
+              "name": "SOL SK하이닉스선물단일종목인버스2X",
+              "close": 7480,
+              "change": 12.31,
+              "amount": 343503040970.0,
+              "amount_str": "3435억",
+              "market": "KOSDAQ",
+              "theme_name": "기타",
+              "sector_name": "기타",
+              "sector": {
+                "theme": "기타",
+                "sector": "기타"
+              }
+            },
+            {
+              "ticker": "010120",
+              "name": "LS ELECTRIC",
+              "close": 160600,
+              "change": -6.63,
+              "amount": 242326001850.0,
+              "amount_str": "2423억",
+              "market": "KOSPI",
+              "theme_name": "전력설비",
+              "sector_name": "전력설비",
+              "sector": {
+                "theme": "전력설비",
+                "sector": "전력설비"
               }
             },
             {
               "ticker": "012450",
               "name": "한화에어로스페이스",
-              "close": 746000,
-              "change": -0.67,
-              "amount": 49481821000.0,
-              "amount_str": "494억",
+              "close": 728000,
+              "change": -3.06,
+              "amount": 195196258000.0,
+              "amount_str": "1951억",
               "market": "KOSPI",
               "theme_name": "방위산업/전쟁 및 테러",
               "sector_name": "방위산업/전쟁 및 테러",
@@ -144,10 +159,10 @@
             {
               "ticker": "066570",
               "name": "LG전자",
-              "close": 161700,
-              "change": -1.4,
-              "amount": 43401683600.0,
-              "amount_str": "434억",
+              "close": 154000,
+              "change": -6.1,
+              "amount": 148555491450.0,
+              "amount_str": "1485억",
               "market": "KOSPI",
               "theme_name": "지능형로봇/인공지능(AI)",
               "sector_name": "지능형로봇/인공지능(AI)",
@@ -157,63 +172,48 @@
               }
             },
             {
+              "ticker": "000270",
+              "name": "기아",
+              "close": 98600,
+              "change": -0.4,
+              "amount": 146235665456.0,
+              "amount_str": "1462억",
+              "market": "KOSPI",
+              "theme_name": "전기차",
+              "sector_name": "전기차",
+              "sector": {
+                "theme": "전기차",
+                "sector": "전기차"
+              }
+            },
+            {
+              "ticker": "034730",
+              "name": "SK",
+              "close": 561000,
+              "change": -1.58,
+              "amount": 141722011500.0,
+              "amount_str": "1417억",
+              "market": "KOSPI",
+              "theme_name": "클라우드 컴퓨팅",
+              "sector_name": "클라우드 컴퓨팅",
+              "sector": {
+                "theme": "클라우드 컴퓨팅",
+                "sector": "클라우드 컴퓨팅"
+              }
+            },
+            {
               "ticker": "105560",
               "name": "KB금융",
-              "close": 149300,
-              "change": -0.8,
-              "amount": 38996023350.0,
-              "amount_str": "389억",
+              "close": 149900,
+              "change": -0.4,
+              "amount": 141288916650.0,
+              "amount_str": "1412억",
               "market": "KOSPI",
               "theme_name": "인터넷은행",
               "sector_name": "인터넷은행",
               "sector": {
                 "theme": "인터넷은행",
                 "sector": "인터넷은행"
-              }
-            },
-            {
-              "ticker": "150900",
-              "name": "파수AI",
-              "close": 9800,
-              "change": 15.02,
-              "amount": 34684853095.0,
-              "amount_str": "346억",
-              "market": "KOSDAQ",
-              "theme_name": "재택근무/스마트워크",
-              "sector_name": "재택근무/스마트워크",
-              "sector": {
-                "theme": "재택근무/스마트워크",
-                "sector": "재택근무/스마트워크"
-              }
-            },
-            {
-              "ticker": "035420",
-              "name": "NAVER",
-              "close": 168200,
-              "change": -0.83,
-              "amount": 34562916350.0,
-              "amount_str": "345억",
-              "market": "KOSPI",
-              "theme_name": "AI 챗봇(챗GPT 등)",
-              "sector_name": "AI 챗봇(챗GPT 등)",
-              "sector": {
-                "theme": "AI 챗봇(챗GPT 등)",
-                "sector": "AI 챗봇(챗GPT 등)"
-              }
-            },
-            {
-              "ticker": "012330",
-              "name": "현대모비스",
-              "close": 361000,
-              "change": 1.55,
-              "amount": 33803975500.0,
-              "amount_str": "338억",
-              "market": "KOSPI",
-              "theme_name": "음성인식",
-              "sector_name": "음성인식",
-              "sector": {
-                "theme": "음성인식",
-                "sector": "음성인식"
               }
             }
           ]
@@ -222,21 +222,21 @@
     },
     {
       "sector": "MLCC(적층세라믹콘덴서)",
-      "total_amount": 371395190500.0,
-      "total_str": "3713억",
+      "total_amount": 1604246295500.0,
+      "total_str": "1.6조",
       "themes": [
         {
           "theme": "MLCC(적층세라믹콘덴서)",
-          "total_amount": 371395190500.0,
-          "total_str": "3713억",
+          "total_amount": 1604246295500.0,
+          "total_str": "1.6조",
           "count": 1,
           "champion": {
             "ticker": "009150",
             "name": "삼성전기",
-            "close": 1088000,
-            "change": 2.64,
-            "amount": 371395190500.0,
-            "amount_str": "3713억",
+            "close": 981000,
+            "change": -7.45,
+            "amount": 1604246295500.0,
+            "amount_str": "1.6조",
             "market": "KOSPI",
             "theme_name": "MLCC(적층세라믹콘덴서)",
             "sector_name": "MLCC(적층세라믹콘덴서)",
@@ -251,21 +251,21 @@
     },
     {
       "sector": "모바일콘텐츠(스마트폰/태블릿PC)",
-      "total_amount": 182697824500.0,
-      "total_str": "1826억",
+      "total_amount": 634352971500.0,
+      "total_str": "6343억",
       "themes": [
         {
           "theme": "모바일콘텐츠(스마트폰/태블릿PC)",
-          "total_amount": 182697824500.0,
-          "total_str": "1826억",
+          "total_amount": 634352971500.0,
+          "total_str": "6343억",
           "count": 1,
           "champion": {
             "ticker": "402340",
             "name": "SK스퀘어",
-            "close": 898000,
-            "change": 5.52,
-            "amount": 182697824500.0,
-            "amount_str": "1826억",
+            "close": 802000,
+            "change": -5.76,
+            "amount": 634352971500.0,
+            "amount_str": "6343억",
             "market": "KOSPI",
             "theme_name": "모바일콘텐츠(스마트폰/태블릿PC)",
             "sector_name": "모바일콘텐츠(스마트폰/태블릿PC)",
@@ -279,67 +279,51 @@
       ]
     },
     {
-      "sector": "메타버스(Metaverse)",
-      "total_amount": 90357972151.0,
-      "total_str": "903억",
+      "sector": "2차전지(전고체)",
+      "total_amount": 279539034500.0,
+      "total_str": "2795억",
       "themes": [
         {
-          "theme": "메타버스(Metaverse)",
-          "total_amount": 90357972151.0,
-          "total_str": "903억",
-          "count": 2,
+          "theme": "2차전지(전고체)",
+          "total_amount": 279539034500.0,
+          "total_str": "2795억",
+          "count": 1,
           "champion": {
-            "ticker": "005380",
-            "name": "현대차",
-            "close": 285500,
-            "change": 1.96,
-            "amount": 90249052500.0,
-            "amount_str": "902억",
+            "ticker": "006400",
+            "name": "삼성SDI",
+            "close": 455000,
+            "change": -4.91,
+            "amount": 279539034500.0,
+            "amount_str": "2795억",
             "market": "KOSPI",
-            "theme_name": "메타버스(Metaverse)",
-            "sector_name": "메타버스(Metaverse)",
+            "theme_name": "2차전지(전고체)",
+            "sector_name": "2차전지(전고체)",
             "sector": {
-              "theme": "메타버스(Metaverse)",
-              "sector": "메타버스(Metaverse)"
+              "theme": "2차전지(전고체)",
+              "sector": "2차전지(전고체)"
             }
           },
-          "stocks": [
-            {
-              "ticker": "193250",
-              "name": "링크드",
-              "close": 1561,
-              "change": -8.82,
-              "amount": 108919651.0,
-              "amount_str": "1억",
-              "market": "KOSDAQ",
-              "theme_name": "메타버스(Metaverse)",
-              "sector_name": "메타버스(Metaverse)",
-              "sector": {
-                "theme": "메타버스(Metaverse)",
-                "sector": "메타버스(Metaverse)"
-              }
-            }
-          ]
+          "stocks": []
         }
       ]
     },
     {
       "sector": "원자력발전소 해체",
-      "total_amount": 88317714700.0,
-      "total_str": "883억",
+      "total_amount": 253928723550.0,
+      "total_str": "2539억",
       "themes": [
         {
           "theme": "원자력발전소 해체",
-          "total_amount": 88317714700.0,
-          "total_str": "883억",
+          "total_amount": 253928723550.0,
+          "total_str": "2539억",
           "count": 1,
           "champion": {
             "ticker": "034020",
             "name": "두산에너빌리티",
-            "close": 53600,
-            "change": -2.01,
-            "amount": 88317714700.0,
-            "amount_str": "883억",
+            "close": 50500,
+            "change": -7.68,
+            "amount": 253928723550.0,
+            "amount_str": "2539억",
             "market": "KOSPI",
             "theme_name": "원자력발전소 해체",
             "sector_name": "원자력발전소 해체",
@@ -353,118 +337,44 @@
       ]
     },
     {
-      "sector": "핀테크(FinTech)",
-      "total_amount": 76510938742.0,
-      "total_str": "765억",
+      "sector": "메타버스(Metaverse)",
+      "total_amount": 238496850113.0,
+      "total_str": "2384억",
       "themes": [
         {
-          "theme": "핀테크(FinTech)",
-          "total_amount": 76510938742.0,
-          "total_str": "765억",
+          "theme": "메타버스(Metaverse)",
+          "total_amount": 238496850113.0,
+          "total_str": "2384억",
           "count": 2,
           "champion": {
-            "ticker": "158430",
-            "name": "아톤",
-            "close": 7410,
-            "change": 5.11,
-            "amount": 67636804450.0,
-            "amount_str": "676억",
-            "market": "KOSDAQ",
-            "theme_name": "핀테크(FinTech)",
-            "sector_name": "핀테크(FinTech)",
+            "ticker": "005380",
+            "name": "현대차",
+            "close": 271000,
+            "change": -3.21,
+            "amount": 238439914750.0,
+            "amount_str": "2384억",
+            "market": "KOSPI",
+            "theme_name": "메타버스(Metaverse)",
+            "sector_name": "메타버스(Metaverse)",
             "sector": {
-              "theme": "핀테크(FinTech)",
-              "sector": "핀테크(FinTech)"
+              "theme": "메타버스(Metaverse)",
+              "sector": "메타버스(Metaverse)"
             }
           },
           "stocks": [
             {
-              "ticker": "232830",
-              "name": "아이티센피엔에스",
-              "close": 3640,
-              "change": 18.57,
-              "amount": 8874134292.0,
-              "amount_str": "88억",
+              "ticker": "291230",
+              "name": "컴투스엔",
+              "close": 2000,
+              "change": -3.85,
+              "amount": 56935363.0,
+              "amount_str": "0억",
               "market": "KOSDAQ",
-              "theme_name": "핀테크(FinTech)",
-              "sector_name": "핀테크(FinTech)",
+              "theme_name": "메타버스(Metaverse)",
+              "sector_name": "메타버스(Metaverse)",
               "sector": {
-                "theme": "핀테크(FinTech)",
-                "sector": "핀테크(FinTech)"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sector": "전력설비",
-      "total_amount": 71062768900.0,
-      "total_str": "710억",
-      "themes": [
-        {
-          "theme": "전력설비",
-          "total_amount": 71062768900.0,
-          "total_str": "710억",
-          "count": 1,
-          "champion": {
-            "ticker": "010120",
-            "name": "LS ELECTRIC",
-            "close": 169600,
-            "change": -1.4,
-            "amount": 71062768900.0,
-            "amount_str": "710억",
-            "market": "KOSPI",
-            "theme_name": "전력설비",
-            "sector_name": "전력설비",
-            "sector": {
-              "theme": "전력설비",
-              "sector": "전력설비"
-            }
-          },
-          "stocks": []
-        }
-      ]
-    },
-    {
-      "sector": "수소차(연료전지/부품/충전소 등)",
-      "total_amount": 66440163100.0,
-      "total_str": "664억",
-      "themes": [
-        {
-          "theme": "수소차(연료전지/부품/충전소 등)",
-          "total_amount": 66440163100.0,
-          "total_str": "664억",
-          "count": 2,
-          "champion": {
-            "ticker": "298040",
-            "name": "효성중공업",
-            "close": 2429000,
-            "change": 1.04,
-            "amount": 58507484500.0,
-            "amount_str": "585억",
-            "market": "KOSPI",
-            "theme_name": "수소차(연료전지/부품/충전소 등)",
-            "sector_name": "수소차(연료전지/부품/충전소 등)",
-            "sector": {
-              "theme": "수소차(연료전지/부품/충전소 등)",
-              "sector": "수소차(연료전지/부품/충전소 등)"
-            }
-          },
-          "stocks": [
-            {
-              "ticker": "170920",
-              "name": "엘티씨",
-              "close": 42250,
-              "change": 7.1,
-              "amount": 7932678600.0,
-              "amount_str": "79억",
-              "market": "KOSDAQ",
-              "theme_name": "수소차(연료전지/부품/충전소 등)",
-              "sector_name": "수소차(연료전지/부품/충전소 등)",
-              "sector": {
-                "theme": "수소차(연료전지/부품/충전소 등)",
-                "sector": "수소차(연료전지/부품/충전소 등)"
+                "theme": "메타버스(Metaverse)",
+                "sector": "메타버스(Metaverse)"
               }
             }
           ]
@@ -473,21 +383,21 @@
     },
     {
       "sector": "K-뉴딜지수",
-      "total_amount": 44691654250.0,
-      "total_str": "446억",
+      "total_amount": 222966841250.0,
+      "total_str": "2229억",
       "themes": [
         {
           "theme": "K-뉴딜지수",
-          "total_amount": 44691654250.0,
-          "total_str": "446억",
+          "total_amount": 222966841250.0,
+          "total_str": "2229억",
           "count": 2,
           "champion": {
             "ticker": "068270",
             "name": "셀트리온",
-            "close": 215500,
-            "change": -1.6,
-            "amount": 28060969750.0,
-            "amount_str": "280억",
+            "close": 217500,
+            "change": -0.68,
+            "amount": 136890360750.0,
+            "amount_str": "1368억",
             "market": "KOSPI",
             "theme_name": "K-뉴딜지수",
             "sector_name": "K-뉴딜지수",
@@ -500,10 +410,10 @@
             {
               "ticker": "207940",
               "name": "삼성바이오로직스",
-              "close": 1301000,
-              "change": -0.54,
-              "amount": 16630684500.0,
-              "amount_str": "166억",
+              "close": 1310000,
+              "change": 0.15,
+              "amount": 86076480500.0,
+              "amount_str": "860억",
               "market": "KOSPI",
               "theme_name": "K-뉴딜지수",
               "sector_name": "K-뉴딜지수",
@@ -518,21 +428,21 @@
     },
     {
       "sector": "지주사",
-      "total_amount": 34555594325.0,
-      "total_str": "345억",
+      "total_amount": 161542750450.0,
+      "total_str": "1615억",
       "themes": [
         {
           "theme": "지주사",
-          "total_amount": 34555594325.0,
-          "total_str": "345억",
+          "total_amount": 161542750450.0,
+          "total_str": "1615억",
           "count": 3,
           "champion": {
             "ticker": "055550",
             "name": "신한지주",
-            "close": 86900,
-            "change": -1.14,
-            "amount": 15343779950.0,
-            "amount_str": "153억",
+            "close": 87700,
+            "change": -0.23,
+            "amount": 79154370350.0,
+            "amount_str": "791억",
             "market": "KOSPI",
             "theme_name": "지주사",
             "sector_name": "지주사",
@@ -545,10 +455,10 @@
             {
               "ticker": "316140",
               "name": "우리금융지주",
-              "close": 31250,
-              "change": -1.88,
-              "amount": 10773926475.0,
-              "amount_str": "107억",
+              "close": 31500,
+              "change": -1.1,
+              "amount": 49232821650.0,
+              "amount_str": "492억",
               "market": "KOSPI",
               "theme_name": "지주사",
               "sector_name": "지주사",
@@ -560,10 +470,10 @@
             {
               "ticker": "138040",
               "name": "메리츠금융지주",
-              "close": 129900,
-              "change": -3.64,
-              "amount": 8437887900.0,
-              "amount_str": "84억",
+              "close": 132000,
+              "change": -2.08,
+              "amount": 33155558450.0,
+              "amount_str": "331억",
               "market": "KOSPI",
               "theme_name": "지주사",
               "sector_name": "지주사",
@@ -578,21 +488,21 @@
     },
     {
       "sector": "2차전지",
-      "total_amount": 26695965334.0,
-      "total_str": "266억",
+      "total_amount": 159831386689.0,
+      "total_str": "1598억",
       "themes": [
         {
           "theme": "2차전지",
-          "total_amount": 26695965334.0,
-          "total_str": "266억",
+          "total_amount": 159831386689.0,
+          "total_str": "1598억",
           "count": 3,
           "champion": {
             "ticker": "373220",
             "name": "LG에너지솔루션",
-            "close": 325000,
-            "change": -0.46,
-            "amount": 23746563250.0,
-            "amount_str": "237억",
+            "close": 313000,
+            "change": -4.13,
+            "amount": 96464488000.0,
+            "amount_str": "964억",
             "market": "KOSPI",
             "theme_name": "2차전지",
             "sector_name": "2차전지",
@@ -603,13 +513,13 @@
           },
           "stocks": [
             {
-              "ticker": "065130",
-              "name": "탑엔지니어링",
-              "close": 2680,
-              "change": 13.8,
-              "amount": 1578184577.0,
-              "amount_str": "15억",
-              "market": "KOSDAQ",
+              "ticker": "005490",
+              "name": "POSCO홀딩스",
+              "close": 262000,
+              "change": -2.6,
+              "amount": 61942074750.0,
+              "amount_str": "619억",
+              "market": "KOSPI",
               "theme_name": "2차전지",
               "sector_name": "2차전지",
               "sector": {
@@ -622,8 +532,8 @@
               "name": "파인텍",
               "close": 1474,
               "change": 29.98,
-              "amount": 1371217507.0,
-              "amount_str": "13억",
+              "amount": 1424823939.0,
+              "amount_str": "14억",
               "market": "KOSDAQ",
               "theme_name": "2차전지",
               "sector_name": "2차전지",
@@ -637,89 +547,44 @@
       ]
     },
     {
-      "sector": "2021 하반기 신규상장",
-      "total_amount": 23780409300.0,
-      "total_str": "237억",
+      "sector": "AI 챗봇(챗GPT 등)",
+      "total_amount": 123143458785.0,
+      "total_str": "1231억",
       "themes": [
         {
-          "theme": "2021 하반기 신규상장",
-          "total_amount": 23780409300.0,
-          "total_str": "237억",
+          "theme": "AI 챗봇(챗GPT 등)",
+          "total_amount": 123143458785.0,
+          "total_str": "1231억",
           "count": 2,
           "champion": {
-            "ticker": "329180",
-            "name": "HD현대중공업",
-            "close": 264500,
-            "change": -2.94,
-            "amount": 18337179750.0,
-            "amount_str": "183억",
+            "ticker": "035420",
+            "name": "NAVER",
+            "close": 162600,
+            "change": -4.13,
+            "amount": 123139069850.0,
+            "amount_str": "1231억",
             "market": "KOSPI",
-            "theme_name": "2021 하반기 신규상장",
-            "sector_name": "2021 하반기 신규상장",
+            "theme_name": "AI 챗봇(챗GPT 등)",
+            "sector_name": "AI 챗봇(챗GPT 등)",
             "sector": {
-              "theme": "2021 하반기 신규상장",
-              "sector": "2021 하반기 신규상장"
+              "theme": "AI 챗봇(챗GPT 등)",
+              "sector": "AI 챗봇(챗GPT 등)"
             }
           },
           "stocks": [
             {
-              "ticker": "159010",
-              "name": "아스플로",
-              "close": 28100,
-              "change": 14.0,
-              "amount": 5443229550.0,
-              "amount_str": "54억",
+              "ticker": "099390",
+              "name": "브레인즈컴퍼니",
+              "close": 3185,
+              "change": -1.39,
+              "amount": 4388935.0,
+              "amount_str": "0억",
               "market": "KOSDAQ",
-              "theme_name": "2021 하반기 신규상장",
-              "sector_name": "2021 하반기 신규상장",
+              "theme_name": "AI 챗봇(챗GPT 등)",
+              "sector_name": "AI 챗봇(챗GPT 등)",
               "sector": {
-                "theme": "2021 하반기 신규상장",
-                "sector": "2021 하반기 신규상장"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sector": "2023 하반기 신규상장",
-      "total_amount": 12050044465.0,
-      "total_str": "120억",
-      "themes": [
-        {
-          "theme": "2023 하반기 신규상장",
-          "total_amount": 12050044465.0,
-          "total_str": "120억",
-          "count": 2,
-          "champion": {
-            "ticker": "402490",
-            "name": "그린리소스",
-            "close": 6440,
-            "change": 24.08,
-            "amount": 11705082445.0,
-            "amount_str": "117억",
-            "market": "KOSDAQ",
-            "theme_name": "2023 하반기 신규상장",
-            "sector_name": "2023 하반기 신규상장",
-            "sector": {
-              "theme": "2023 하반기 신규상장",
-              "sector": "2023 하반기 신규상장"
-            }
-          },
-          "stocks": [
-            {
-              "ticker": "424960",
-              "name": "스마트레이더시스템",
-              "close": 3010,
-              "change": 8.27,
-              "amount": 344962020.0,
-              "amount_str": "3억",
-              "market": "KOSDAQ",
-              "theme_name": "2023 하반기 신규상장",
-              "sector_name": "2023 하반기 신규상장",
-              "sector": {
-                "theme": "2023 하반기 신규상장",
-                "sector": "2023 하반기 신규상장"
+                "theme": "AI 챗봇(챗GPT 등)",
+                "sector": "AI 챗봇(챗GPT 등)"
               }
             }
           ]
@@ -728,15 +593,15 @@
     }
   ],
   "date": "2026년 12월 04일",
-  "generated_at": "10:16",
+  "generated_at": "22:33",
   "top60": [
     {
       "ticker": "000660",
       "name": "SK하이닉스",
-      "close": 1424000,
-      "change": 6.51,
-      "amount": 1647892645000.0,
-      "amount_str": "1.6조",
+      "close": 1268000,
+      "change": -5.16,
+      "amount": 7629545506757.0,
+      "amount_str": "7.6조",
       "market": "KOSPI",
       "theme_name": "시스템반도체",
       "sector_name": "시스템반도체",
@@ -748,10 +613,10 @@
     {
       "ticker": "005930",
       "name": "삼성전자",
-      "close": 209750,
-      "change": 4.35,
-      "amount": 1182651063000.0,
-      "amount_str": "1.2조",
+      "close": 190900,
+      "change": -5.02,
+      "amount": 5195323554350.0,
+      "amount_str": "5.2조",
       "market": "KOSPI",
       "theme_name": "시스템반도체",
       "sector_name": "시스템반도체",
@@ -763,10 +628,10 @@
     {
       "ticker": "069500",
       "name": "KODEX 200",
-      "close": 89720,
-      "change": 3.25,
-      "amount": 654460955477.0,
-      "amount_str": "6544억",
+      "close": 82330,
+      "change": -5.26,
+      "amount": 2707567303269.0,
+      "amount_str": "2.7조",
       "market": "KOSPI",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -778,10 +643,10 @@
     {
       "ticker": "009150",
       "name": "삼성전기",
-      "close": 1088000,
-      "change": 2.64,
-      "amount": 371395190500.0,
-      "amount_str": "3713억",
+      "close": 981000,
+      "change": -7.45,
+      "amount": 1604246295500.0,
+      "amount_str": "1.6조",
       "market": "KOSPI",
       "theme_name": "MLCC(적층세라믹콘덴서)",
       "sector_name": "MLCC(적층세라믹콘덴서)",
@@ -791,12 +656,27 @@
       }
     },
     {
+      "ticker": "252670",
+      "name": "KODEX 200선물인버스2X",
+      "close": 105,
+      "change": 10.53,
+      "amount": 1253914359345.0,
+      "amount_str": "1.3조",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
       "ticker": "005935",
       "name": "삼성전자우",
-      "close": 172700,
-      "change": 4.73,
-      "amount": 280002867950.0,
-      "amount_str": "2800억",
+      "close": 158500,
+      "change": -3.88,
+      "amount": 1046478585750.0,
+      "amount_str": "1.0조",
       "market": "KOSPI",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -808,10 +688,10 @@
     {
       "ticker": "402340",
       "name": "SK스퀘어",
-      "close": 898000,
-      "change": 5.52,
-      "amount": 182697824500.0,
-      "amount_str": "1826억",
+      "close": 802000,
+      "change": -5.76,
+      "amount": 634352971500.0,
+      "amount_str": "6343억",
       "market": "KOSPI",
       "theme_name": "모바일콘텐츠(스마트폰/태블릿PC)",
       "sector_name": "모바일콘텐츠(스마트폰/태블릿PC)",
@@ -821,12 +701,12 @@
       }
     },
     {
-      "ticker": "271160",
-      "name": "하나에어로",
-      "close": 9350,
-      "change": 19.87,
-      "amount": 110840173675.0,
-      "amount_str": "1108억",
+      "ticker": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "close": 7480,
+      "change": 12.31,
+      "amount": 343503040970.0,
+      "amount_str": "3435억",
       "market": "KOSDAQ",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -836,27 +716,27 @@
       }
     },
     {
-      "ticker": "005380",
-      "name": "현대차",
-      "close": 285500,
-      "change": 1.96,
-      "amount": 90249052500.0,
-      "amount_str": "902억",
+      "ticker": "006400",
+      "name": "삼성SDI",
+      "close": 455000,
+      "change": -4.91,
+      "amount": 279539034500.0,
+      "amount_str": "2795억",
       "market": "KOSPI",
-      "theme_name": "메타버스(Metaverse)",
-      "sector_name": "메타버스(Metaverse)",
+      "theme_name": "2차전지(전고체)",
+      "sector_name": "2차전지(전고체)",
       "sector": {
-        "theme": "메타버스(Metaverse)",
-        "sector": "메타버스(Metaverse)"
+        "theme": "2차전지(전고체)",
+        "sector": "2차전지(전고체)"
       }
     },
     {
       "ticker": "034020",
       "name": "두산에너빌리티",
-      "close": 53600,
-      "change": -2.01,
-      "amount": 88317714700.0,
-      "amount_str": "883억",
+      "close": 50500,
+      "change": -7.68,
+      "amount": 253928723550.0,
+      "amount_str": "2539억",
       "market": "KOSPI",
       "theme_name": "원자력발전소 해체",
       "sector_name": "원자력발전소 해체",
@@ -868,10 +748,10 @@
     {
       "ticker": "010120",
       "name": "LS ELECTRIC",
-      "close": 169600,
-      "change": -1.4,
-      "amount": 71062768900.0,
-      "amount_str": "710억",
+      "close": 160600,
+      "change": -6.63,
+      "amount": 242326001850.0,
+      "amount_str": "2423억",
       "market": "KOSPI",
       "theme_name": "전력설비",
       "sector_name": "전력설비",
@@ -881,57 +761,27 @@
       }
     },
     {
-      "ticker": "158430",
-      "name": "아톤",
-      "close": 7410,
-      "change": 5.11,
-      "amount": 67636804450.0,
-      "amount_str": "676억",
-      "market": "KOSDAQ",
-      "theme_name": "핀테크(FinTech)",
-      "sector_name": "핀테크(FinTech)",
-      "sector": {
-        "theme": "핀테크(FinTech)",
-        "sector": "핀테크(FinTech)"
-      }
-    },
-    {
-      "ticker": "006400",
-      "name": "삼성SDI",
-      "close": 483000,
-      "change": 0.94,
-      "amount": 67497582250.0,
-      "amount_str": "674억",
+      "ticker": "005380",
+      "name": "현대차",
+      "close": 271000,
+      "change": -3.21,
+      "amount": 238439914750.0,
+      "amount_str": "2384억",
       "market": "KOSPI",
-      "theme_name": "2차전지(전고체)",
-      "sector_name": "2차전지(전고체)",
+      "theme_name": "메타버스(Metaverse)",
+      "sector_name": "메타버스(Metaverse)",
       "sector": {
-        "theme": "2차전지(전고체)",
-        "sector": "2차전지(전고체)"
-      }
-    },
-    {
-      "ticker": "298040",
-      "name": "효성중공업",
-      "close": 2429000,
-      "change": 1.04,
-      "amount": 58507484500.0,
-      "amount_str": "585억",
-      "market": "KOSPI",
-      "theme_name": "수소차(연료전지/부품/충전소 등)",
-      "sector_name": "수소차(연료전지/부품/충전소 등)",
-      "sector": {
-        "theme": "수소차(연료전지/부품/충전소 등)",
-        "sector": "수소차(연료전지/부품/충전소 등)"
+        "theme": "메타버스(Metaverse)",
+        "sector": "메타버스(Metaverse)"
       }
     },
     {
       "ticker": "012450",
       "name": "한화에어로스페이스",
-      "close": 746000,
-      "change": -0.67,
-      "amount": 49481821000.0,
-      "amount_str": "494억",
+      "close": 728000,
+      "change": -3.06,
+      "amount": 195196258000.0,
+      "amount_str": "1951억",
       "market": "KOSPI",
       "theme_name": "방위산업/전쟁 및 테러",
       "sector_name": "방위산업/전쟁 및 테러",
@@ -943,10 +793,10 @@
     {
       "ticker": "066570",
       "name": "LG전자",
-      "close": 161700,
-      "change": -1.4,
-      "amount": 43401683600.0,
-      "amount_str": "434억",
+      "close": 154000,
+      "change": -6.1,
+      "amount": 148555491450.0,
+      "amount_str": "1485억",
       "market": "KOSPI",
       "theme_name": "지능형로봇/인공지능(AI)",
       "sector_name": "지능형로봇/인공지능(AI)",
@@ -956,147 +806,12 @@
       }
     },
     {
-      "ticker": "105560",
-      "name": "KB금융",
-      "close": 149300,
-      "change": -0.8,
-      "amount": 38996023350.0,
-      "amount_str": "389억",
-      "market": "KOSPI",
-      "theme_name": "인터넷은행",
-      "sector_name": "인터넷은행",
-      "sector": {
-        "theme": "인터넷은행",
-        "sector": "인터넷은행"
-      }
-    },
-    {
-      "ticker": "150900",
-      "name": "파수AI",
-      "close": 9800,
-      "change": 15.02,
-      "amount": 34684853095.0,
-      "amount_str": "346억",
-      "market": "KOSDAQ",
-      "theme_name": "재택근무/스마트워크",
-      "sector_name": "재택근무/스마트워크",
-      "sector": {
-        "theme": "재택근무/스마트워크",
-        "sector": "재택근무/스마트워크"
-      }
-    },
-    {
-      "ticker": "035420",
-      "name": "NAVER",
-      "close": 168200,
-      "change": -0.83,
-      "amount": 34562916350.0,
-      "amount_str": "345억",
-      "market": "KOSPI",
-      "theme_name": "AI 챗봇(챗GPT 등)",
-      "sector_name": "AI 챗봇(챗GPT 등)",
-      "sector": {
-        "theme": "AI 챗봇(챗GPT 등)",
-        "sector": "AI 챗봇(챗GPT 등)"
-      }
-    },
-    {
-      "ticker": "012330",
-      "name": "현대모비스",
-      "close": 361000,
-      "change": 1.55,
-      "amount": 33803975500.0,
-      "amount_str": "338억",
-      "market": "KOSPI",
-      "theme_name": "음성인식",
-      "sector_name": "음성인식",
-      "sector": {
-        "theme": "음성인식",
-        "sector": "음성인식"
-      }
-    },
-    {
-      "ticker": "034730",
-      "name": "SK",
-      "close": 602000,
-      "change": 5.61,
-      "amount": 31832201000.0,
-      "amount_str": "318억",
-      "market": "KOSPI",
-      "theme_name": "클라우드 컴퓨팅",
-      "sector_name": "클라우드 컴퓨팅",
-      "sector": {
-        "theme": "클라우드 컴퓨팅",
-        "sector": "클라우드 컴퓨팅"
-      }
-    },
-    {
-      "ticker": "086790",
-      "name": "하나금융지주",
-      "close": 122800,
-      "change": 0.74,
-      "amount": 29005222300.0,
-      "amount_str": "290억",
-      "market": "KOSPI",
-      "theme_name": "토스(toss)",
-      "sector_name": "토스(toss)",
-      "sector": {
-        "theme": "토스(toss)",
-        "sector": "토스(toss)"
-      }
-    },
-    {
-      "ticker": "452190",
-      "name": "한빛레이저",
-      "close": 5780,
-      "change": 19.3,
-      "amount": 28993961303.0,
-      "amount_str": "289억",
-      "market": "KOSDAQ",
-      "theme_name": "2024 상반기 신규상장",
-      "sector_name": "2024 상반기 신규상장",
-      "sector": {
-        "theme": "2024 상반기 신규상장",
-        "sector": "2024 상반기 신규상장"
-      }
-    },
-    {
-      "ticker": "068270",
-      "name": "셀트리온",
-      "close": 215500,
-      "change": -1.6,
-      "amount": 28060969750.0,
-      "amount_str": "280억",
-      "market": "KOSPI",
-      "theme_name": "K-뉴딜지수",
-      "sector_name": "K-뉴딜지수",
-      "sector": {
-        "theme": "K-뉴딜지수",
-        "sector": "K-뉴딜지수"
-      }
-    },
-    {
-      "ticker": "092870",
-      "name": "엑시콘",
-      "close": 69600,
-      "change": 11.54,
-      "amount": 26238815550.0,
-      "amount_str": "262억",
-      "market": "KOSDAQ",
-      "theme_name": "CXL(컴퓨트익스프레스링크)",
-      "sector_name": "CXL(컴퓨트익스프레스링크)",
-      "sector": {
-        "theme": "CXL(컴퓨트익스프레스링크)",
-        "sector": "CXL(컴퓨트익스프레스링크)"
-      }
-    },
-    {
       "ticker": "000270",
       "name": "기아",
-      "close": 100000,
-      "change": 1.01,
-      "amount": 25800653950.0,
-      "amount_str": "258억",
+      "close": 98600,
+      "change": -0.4,
+      "amount": 146235665456.0,
+      "amount_str": "1462억",
       "market": "KOSPI",
       "theme_name": "전기차",
       "sector_name": "전기차",
@@ -1106,72 +821,42 @@
       }
     },
     {
-      "ticker": "373220",
-      "name": "LG에너지솔루션",
-      "close": 325000,
-      "change": -0.46,
-      "amount": 23746563250.0,
-      "amount_str": "237억",
+      "ticker": "034730",
+      "name": "SK",
+      "close": 561000,
+      "change": -1.58,
+      "amount": 141722011500.0,
+      "amount_str": "1417억",
       "market": "KOSPI",
-      "theme_name": "2차전지",
-      "sector_name": "2차전지",
+      "theme_name": "클라우드 컴퓨팅",
+      "sector_name": "클라우드 컴퓨팅",
       "sector": {
-        "theme": "2차전지",
-        "sector": "2차전지"
+        "theme": "클라우드 컴퓨팅",
+        "sector": "클라우드 컴퓨팅"
       }
     },
     {
-      "ticker": "425040",
-      "name": "티이엠씨",
-      "close": 14030,
-      "change": 21.37,
-      "amount": 20841336585.0,
-      "amount_str": "208억",
-      "market": "KOSDAQ",
-      "theme_name": "2023 상반기 신규상장",
-      "sector_name": "2023 상반기 신규상장",
-      "sector": {
-        "theme": "2023 상반기 신규상장",
-        "sector": "2023 상반기 신규상장"
-      }
-    },
-    {
-      "ticker": "489790",
-      "name": "한화비전",
-      "close": 48350,
-      "change": 12.18,
-      "amount": 19779803150.0,
-      "amount_str": "197억",
-      "market": "KOSDAQ",
-      "theme_name": "기타",
-      "sector_name": "기타",
-      "sector": {
-        "theme": "기타",
-        "sector": "기타"
-      }
-    },
-    {
-      "ticker": "329180",
-      "name": "HD현대중공업",
-      "close": 264500,
-      "change": -2.94,
-      "amount": 18337179750.0,
-      "amount_str": "183억",
+      "ticker": "105560",
+      "name": "KB금융",
+      "close": 149900,
+      "change": -0.4,
+      "amount": 141288916650.0,
+      "amount_str": "1412억",
       "market": "KOSPI",
-      "theme_name": "2021 하반기 신규상장",
-      "sector_name": "2021 하반기 신규상장",
+      "theme_name": "인터넷은행",
+      "sector_name": "인터넷은행",
       "sector": {
-        "theme": "2021 하반기 신규상장",
-        "sector": "2021 하반기 신규상장"
+        "theme": "인터넷은행",
+        "sector": "인터넷은행"
       }
     },
     {
-      "ticker": "207940",
-      "name": "삼성바이오로직스",
-      "close": 1301000,
-      "change": -0.54,
-      "amount": 16630684500.0,
-      "amount_str": "166억",
+      "ticker": "068270",
+      "name": "셀트리온",
+      "close": 217500,
+      "change": -0.68,
+      "amount": 136890360750.0,
+      "amount_str": "1368억",
       "market": "KOSPI",
       "theme_name": "K-뉴딜지수",
       "sector_name": "K-뉴딜지수",
@@ -1181,147 +866,117 @@
       }
     },
     {
-      "ticker": "032830",
-      "name": "삼성생명",
-      "close": 284500,
-      "change": 1.61,
-      "amount": 16603726250.0,
-      "amount_str": "166억",
+      "ticker": "035420",
+      "name": "NAVER",
+      "close": 162600,
+      "change": -4.13,
+      "amount": 123139069850.0,
+      "amount_str": "1231억",
       "market": "KOSPI",
-      "theme_name": "생명보험",
-      "sector_name": "생명보험",
+      "theme_name": "AI 챗봇(챗GPT 등)",
+      "sector_name": "AI 챗봇(챗GPT 등)",
       "sector": {
-        "theme": "생명보험",
-        "sector": "생명보험"
+        "theme": "AI 챗봇(챗GPT 등)",
+        "sector": "AI 챗봇(챗GPT 등)"
       }
     },
     {
-      "ticker": "225190",
-      "name": "LK삼양",
-      "close": 5780,
-      "change": 9.06,
-      "amount": 16025753545.0,
-      "amount_str": "160억",
-      "market": "KOSDAQ",
-      "theme_name": "카메라모듈/부품",
-      "sector_name": "카메라모듈/부품",
-      "sector": {
-        "theme": "카메라모듈/부품",
-        "sector": "카메라모듈/부품"
-      }
-    },
-    {
-      "ticker": "055550",
-      "name": "신한지주",
-      "close": 86900,
-      "change": -1.14,
-      "amount": 15343779950.0,
-      "amount_str": "153억",
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "close": 124100,
+      "change": 1.8,
+      "amount": 117563168750.0,
+      "amount_str": "1175억",
       "market": "KOSPI",
-      "theme_name": "지주사",
-      "sector_name": "지주사",
+      "theme_name": "토스(toss)",
+      "sector_name": "토스(toss)",
       "sector": {
-        "theme": "지주사",
-        "sector": "지주사"
+        "theme": "토스(toss)",
+        "sector": "토스(toss)"
       }
     },
     {
-      "ticker": "047310",
-      "name": "파워로직스",
-      "close": 3640,
-      "change": 28.17,
-      "amount": 14956728553.0,
-      "amount_str": "149억",
+      "ticker": "Q520102",
+      "name": "미래에셋 인버스 2X 코스피200 선물 ETN B",
+      "close": 34215,
+      "change": 10.62,
+      "amount": 110608738213.0,
+      "amount_str": "1106억",
       "market": "KOSDAQ",
-      "theme_name": "2차전지(소재/부품)",
-      "sector_name": "2차전지(소재/부품)",
+      "theme_name": "기타",
+      "sector_name": "기타",
       "sector": {
-        "theme": "2차전지(소재/부품)",
-        "sector": "2차전지(소재/부품)"
+        "theme": "기타",
+        "sector": "기타"
       }
     },
     {
-      "ticker": "028260",
-      "name": "삼성물산",
+      "ticker": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "close": 4490,
+      "change": 15.13,
+      "amount": 109272667496.0,
+      "amount_str": "1092억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "012330",
+      "name": "현대모비스",
+      "close": 345000,
+      "change": -2.95,
+      "amount": 106040433000.0,
+      "amount_str": "1060억",
+      "market": "KOSPI",
+      "theme_name": "음성인식",
+      "sector_name": "음성인식",
+      "sector": {
+        "theme": "음성인식",
+        "sector": "음성인식"
+      }
+    },
+    {
+      "ticker": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "close": 1962,
+      "change": 13.67,
+      "amount": 105984093918.0,
+      "amount_str": "1059억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
       "close": 313000,
-      "change": 3.3,
-      "amount": 13390302250.0,
-      "amount_str": "133억",
+      "change": -4.13,
+      "amount": 96464488000.0,
+      "amount_str": "964억",
       "market": "KOSPI",
-      "theme_name": "원전",
-      "sector_name": "원전",
+      "theme_name": "2차전지",
+      "sector_name": "2차전지",
       "sector": {
-        "theme": "원전",
-        "sector": "원전"
+        "theme": "2차전지",
+        "sector": "2차전지"
       }
     },
     {
-      "ticker": "402490",
-      "name": "그린리소스",
-      "close": 6440,
-      "change": 24.08,
-      "amount": 11705082445.0,
-      "amount_str": "117억",
-      "market": "KOSDAQ",
-      "theme_name": "2023 하반기 신규상장",
-      "sector_name": "2023 하반기 신규상장",
-      "sector": {
-        "theme": "2023 하반기 신규상장",
-        "sector": "2023 하반기 신규상장"
-      }
-    },
-    {
-      "ticker": "316140",
-      "name": "우리금융지주",
-      "close": 31250,
-      "change": -1.88,
-      "amount": 10773926475.0,
-      "amount_str": "107억",
-      "market": "KOSPI",
-      "theme_name": "지주사",
-      "sector_name": "지주사",
-      "sector": {
-        "theme": "지주사",
-        "sector": "지주사"
-      }
-    },
-    {
-      "ticker": "310210",
-      "name": "보로노이",
-      "close": 162500,
-      "change": 4.5,
-      "amount": 10606713200.0,
-      "amount_str": "106억",
-      "market": "KOSDAQ",
-      "theme_name": "2022 상반기 신규상장",
-      "sector_name": "2022 상반기 신규상장",
-      "sector": {
-        "theme": "2022 상반기 신규상장",
-        "sector": "2022 상반기 신규상장"
-      }
-    },
-    {
-      "ticker": "060900",
-      "name": "에이전트AI",
-      "close": 3720,
-      "change": 14.11,
-      "amount": 9056048774.0,
-      "amount_str": "90억",
-      "market": "KOSDAQ",
-      "theme_name": "태양광에너지",
-      "sector_name": "태양광에너지",
-      "sector": {
-        "theme": "태양광에너지",
-        "sector": "태양광에너지"
-      }
-    },
-    {
-      "ticker": "232830",
-      "name": "아이티센피엔에스",
-      "close": 3640,
-      "change": 18.57,
-      "amount": 8874134292.0,
-      "amount_str": "88억",
+      "ticker": "053300",
+      "name": "한국정보인증",
+      "close": 8420,
+      "change": 29.94,
+      "amount": 92299950550.0,
+      "amount_str": "922억",
       "market": "KOSDAQ",
       "theme_name": "핀테크(FinTech)",
       "sector_name": "핀테크(FinTech)",
@@ -1331,12 +986,57 @@
       }
     },
     {
-      "ticker": "138040",
-      "name": "메리츠금융지주",
-      "close": 129900,
-      "change": -3.64,
-      "amount": 8437887900.0,
-      "amount_str": "84억",
+      "ticker": "032830",
+      "name": "삼성생명",
+      "close": 272000,
+      "change": -2.86,
+      "amount": 91080122000.0,
+      "amount_str": "910억",
+      "market": "KOSPI",
+      "theme_name": "생명보험",
+      "sector_name": "생명보험",
+      "sector": {
+        "theme": "생명보험",
+        "sector": "생명보험"
+      }
+    },
+    {
+      "ticker": "028260",
+      "name": "삼성물산",
+      "close": 292500,
+      "change": -3.47,
+      "amount": 90002976500.0,
+      "amount_str": "900억",
+      "market": "KOSPI",
+      "theme_name": "원전",
+      "sector_name": "원전",
+      "sector": {
+        "theme": "원전",
+        "sector": "원전"
+      }
+    },
+    {
+      "ticker": "207940",
+      "name": "삼성바이오로직스",
+      "close": 1310000,
+      "change": 0.15,
+      "amount": 86076480500.0,
+      "amount_str": "860억",
+      "market": "KOSPI",
+      "theme_name": "K-뉴딜지수",
+      "sector_name": "K-뉴딜지수",
+      "sector": {
+        "theme": "K-뉴딜지수",
+        "sector": "K-뉴딜지수"
+      }
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "close": 87700,
+      "change": -0.23,
+      "amount": 79154370350.0,
+      "amount_str": "791억",
       "market": "KOSPI",
       "theme_name": "지주사",
       "sector_name": "지주사",
@@ -1346,27 +1046,72 @@
       }
     },
     {
-      "ticker": "170920",
-      "name": "엘티씨",
-      "close": 42250,
-      "change": 7.1,
-      "amount": 7932678600.0,
-      "amount_str": "79억",
-      "market": "KOSDAQ",
-      "theme_name": "수소차(연료전지/부품/충전소 등)",
-      "sector_name": "수소차(연료전지/부품/충전소 등)",
+      "ticker": "329180",
+      "name": "HD현대중공업",
+      "close": 255000,
+      "change": -6.42,
+      "amount": 68564277000.0,
+      "amount_str": "685억",
+      "market": "KOSPI",
+      "theme_name": "2021 하반기 신규상장",
+      "sector_name": "2021 하반기 신규상장",
       "sector": {
-        "theme": "수소차(연료전지/부품/충전소 등)",
-        "sector": "수소차(연료전지/부품/충전소 등)"
+        "theme": "2021 하반기 신규상장",
+        "sector": "2021 하반기 신규상장"
+      }
+    },
+    {
+      "ticker": "005490",
+      "name": "POSCO홀딩스",
+      "close": 262000,
+      "change": -2.6,
+      "amount": 61942074750.0,
+      "amount_str": "619억",
+      "market": "KOSPI",
+      "theme_name": "2차전지",
+      "sector_name": "2차전지",
+      "sector": {
+        "theme": "2차전지",
+        "sector": "2차전지"
+      }
+    },
+    {
+      "ticker": "316140",
+      "name": "우리금융지주",
+      "close": 31500,
+      "change": -1.1,
+      "amount": 49232821650.0,
+      "amount_str": "492억",
+      "market": "KOSPI",
+      "theme_name": "지주사",
+      "sector_name": "지주사",
+      "sector": {
+        "theme": "지주사",
+        "sector": "지주사"
+      }
+    },
+    {
+      "ticker": "Q760028",
+      "name": "키움 인버스 2X 반도체TOP10 ETN",
+      "close": 3625,
+      "change": 13.1,
+      "amount": 37216883822.0,
+      "amount_str": "372억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
       }
     },
     {
       "ticker": "000810",
       "name": "삼성화재",
-      "close": 572000,
-      "change": 1.06,
-      "amount": 6364199000.0,
-      "amount_str": "63억",
+      "close": 563000,
+      "change": -0.53,
+      "amount": 37182918500.0,
+      "amount_str": "371억",
       "market": "KOSPI",
       "theme_name": "손해보험",
       "sector_name": "손해보험",
@@ -1376,12 +1121,12 @@
       }
     },
     {
-      "ticker": "140430",
-      "name": "카티스",
-      "close": 3115,
-      "change": 24.6,
-      "amount": 6285205715.0,
-      "amount_str": "62억",
+      "ticker": "Q530148",
+      "name": "삼성 인버스 2X 코스피200 선물 ETN B",
+      "close": 45145,
+      "change": 8.86,
+      "amount": 36432791570.0,
+      "amount_str": "364억",
       "market": "KOSDAQ",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -1391,42 +1136,42 @@
       }
     },
     {
-      "ticker": "032790",
-      "name": "엠젠솔루션",
-      "close": 1431,
-      "change": 15.22,
-      "amount": 5936901613.0,
-      "amount_str": "59억",
+      "ticker": "030960",
+      "name": "양지사",
+      "close": 5640,
+      "change": 15.69,
+      "amount": 35826269190.0,
+      "amount_str": "358억",
       "market": "KOSDAQ",
-      "theme_name": "스마트홈(홈네트워크)",
-      "sector_name": "스마트홈(홈네트워크)",
+      "theme_name": "남북경협",
+      "sector_name": "남북경협",
       "sector": {
-        "theme": "스마트홈(홈네트워크)",
-        "sector": "스마트홈(홈네트워크)"
+        "theme": "남북경협",
+        "sector": "남북경협"
       }
     },
     {
-      "ticker": "159010",
-      "name": "아스플로",
-      "close": 28100,
-      "change": 14.0,
-      "amount": 5443229550.0,
-      "amount_str": "54억",
-      "market": "KOSDAQ",
-      "theme_name": "2021 하반기 신규상장",
-      "sector_name": "2021 하반기 신규상장",
+      "ticker": "138040",
+      "name": "메리츠금융지주",
+      "close": 132000,
+      "change": -2.08,
+      "amount": 33155558450.0,
+      "amount_str": "331억",
+      "market": "KOSPI",
+      "theme_name": "지주사",
+      "sector_name": "지주사",
       "sector": {
-        "theme": "2021 하반기 신규상장",
-        "sector": "2021 하반기 신규상장"
+        "theme": "지주사",
+        "sector": "지주사"
       }
     },
     {
       "ticker": "011200",
       "name": "HMM",
-      "close": 23350,
-      "change": 0.86,
-      "amount": 5197795825.0,
-      "amount_str": "51억",
+      "close": 23250,
+      "change": 0.43,
+      "amount": 29661582800.0,
+      "amount_str": "296억",
       "market": "KOSPI",
       "theme_name": "해운",
       "sector_name": "해운",
@@ -1436,42 +1181,117 @@
       }
     },
     {
-      "ticker": "900270",
-      "name": "헝셩그룹",
-      "close": 1726,
-      "change": 15.92,
-      "amount": 3453922516.0,
-      "amount_str": "34억",
+      "ticker": "252710",
+      "name": "TIGER 200선물인버스2X",
+      "close": 115,
+      "change": 9.52,
+      "amount": 26826890087.0,
+      "amount_str": "268억",
       "market": "KOSDAQ",
-      "theme_name": "엔젤산업",
-      "sector_name": "엔젤산업",
+      "theme_name": "기타",
+      "sector_name": "기타",
       "sector": {
-        "theme": "엔젤산업",
-        "sector": "엔젤산업"
+        "theme": "기타",
+        "sector": "기타"
       }
     },
     {
-      "ticker": "054220",
-      "name": "비츠로시스",
-      "close": 955,
-      "change": 29.93,
-      "amount": 2662024634.0,
-      "amount_str": "26억",
+      "ticker": "Q520057",
+      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
+      "close": 1974,
+      "change": 14.57,
+      "amount": 23896482281.0,
+      "amount_str": "238억",
       "market": "KOSDAQ",
-      "theme_name": "사물인터넷",
-      "sector_name": "사물인터넷",
+      "theme_name": "기타",
+      "sector_name": "기타",
       "sector": {
-        "theme": "사물인터넷",
-        "sector": "사물인터넷"
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "140430",
+      "name": "카티스",
+      "close": 3085,
+      "change": 23.4,
+      "amount": 16118162356.0,
+      "amount_str": "161억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "Q760027",
+      "name": "키움 인버스 2X 전력 TOP5 ETN",
+      "close": 5170,
+      "change": 19.68,
+      "amount": 12191855882.0,
+      "amount_str": "121억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "0193L0",
+      "name": "PLUS 삼성전자선물단일종목인버스2X",
+      "close": 12540,
+      "change": 11.71,
+      "amount": 9199103537.0,
+      "amount_str": "91억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "Q700036",
+      "name": "하나 인버스 2X 반도체 ETN",
+      "close": 2905,
+      "change": 15.28,
+      "amount": 6877791410.0,
+      "amount_str": "68억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "457600",
+      "name": "벡트로보틱스",
+      "close": 2980,
+      "change": 11.82,
+      "amount": 4596221733.0,
+      "amount_str": "45억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
       }
     },
     {
       "ticker": "011390",
       "name": "부산산업",
-      "close": 45500,
-      "change": 16.22,
-      "amount": 1870813900.0,
-      "amount_str": "18억",
+      "close": 50800,
+      "change": 29.76,
+      "amount": 4188388725.0,
+      "amount_str": "41억",
       "market": "KOSDAQ",
       "theme_name": "철도",
       "sector_name": "철도",
@@ -1481,18 +1301,18 @@
       }
     },
     {
-      "ticker": "065130",
-      "name": "탑엔지니어링",
-      "close": 2680,
-      "change": 13.8,
-      "amount": 1578184577.0,
-      "amount_str": "15억",
+      "ticker": "054220",
+      "name": "비츠로시스",
+      "close": 955,
+      "change": 29.93,
+      "amount": 2774902769.0,
+      "amount_str": "27억",
       "market": "KOSDAQ",
-      "theme_name": "2차전지",
-      "sector_name": "2차전지",
+      "theme_name": "사물인터넷",
+      "sector_name": "사물인터넷",
       "sector": {
-        "theme": "2차전지",
-        "sector": "2차전지"
+        "theme": "사물인터넷",
+        "sector": "사물인터넷"
       }
     },
     {
@@ -1500,8 +1320,8 @@
       "name": "파인텍",
       "close": 1474,
       "change": 29.98,
-      "amount": 1371217507.0,
-      "amount_str": "13억",
+      "amount": 1424823939.0,
+      "amount_str": "14억",
       "market": "KOSDAQ",
       "theme_name": "2차전지",
       "sector_name": "2차전지",
@@ -1511,27 +1331,12 @@
       }
     },
     {
-      "ticker": "208640",
-      "name": "썸에이지",
-      "close": 3190,
-      "change": 11.15,
-      "amount": 1117967968.0,
-      "amount_str": "11억",
-      "market": "KOSDAQ",
-      "theme_name": "모바일게임(스마트폰)",
-      "sector_name": "모바일게임(스마트폰)",
-      "sector": {
-        "theme": "모바일게임(스마트폰)",
-        "sector": "모바일게임(스마트폰)"
-      }
-    },
-    {
-      "ticker": "462510",
-      "name": "라메디텍",
-      "close": 2200,
-      "change": 15.85,
-      "amount": 1108499125.0,
-      "amount_str": "11억",
+      "ticker": "Q580088",
+      "name": "KB 인버스 2X KOSPI 200 선물 ETN B",
+      "close": 34300,
+      "change": 10.45,
+      "amount": 1246132372.0,
+      "amount_str": "12억",
       "market": "KOSDAQ",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -1541,27 +1346,102 @@
       }
     },
     {
-      "ticker": "424960",
-      "name": "스마트레이더시스템",
-      "close": 3010,
-      "change": 8.27,
-      "amount": 344962020.0,
+      "ticker": "Q700035",
+      "name": "하나 인버스 2X K방산TOP10 ETN",
+      "close": 12535,
+      "change": 12.57,
+      "amount": 937520900.0,
+      "amount_str": "9억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "253230",
+      "name": "KIWOOM 200선물인버스2X",
+      "close": 107,
+      "change": 9.18,
+      "amount": 655556242.0,
+      "amount_str": "6억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "Q500072",
+      "name": "신한 인버스 2X 코스닥 150 선물 ETN",
+      "close": 1999,
+      "change": 14.62,
+      "amount": 504624696.0,
+      "amount_str": "5억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "253160",
+      "name": "PLUS 200선물인버스2X",
+      "close": 213,
+      "change": 8.67,
+      "amount": 484100962.0,
+      "amount_str": "4억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "Q570082",
+      "name": "한투 인버스2X코스닥150선물 ETN",
+      "close": 1999,
+      "change": 14.36,
+      "amount": 476440385.0,
+      "amount_str": "4억",
+      "market": "KOSDAQ",
+      "theme_name": "기타",
+      "sector_name": "기타",
+      "sector": {
+        "theme": "기타",
+        "sector": "기타"
+      }
+    },
+    {
+      "ticker": "252420",
+      "name": "RISE 200선물인버스2X",
+      "close": 112,
+      "change": 9.8,
+      "amount": 352429141.0,
       "amount_str": "3억",
       "market": "KOSDAQ",
-      "theme_name": "2023 하반기 신규상장",
-      "sector_name": "2023 하반기 신규상장",
+      "theme_name": "기타",
+      "sector_name": "기타",
       "sector": {
-        "theme": "2023 하반기 신규상장",
-        "sector": "2023 하반기 신규상장"
+        "theme": "기타",
+        "sector": "기타"
       }
     },
     {
-      "ticker": "072770",
-      "name": "멤레이비티",
-      "close": 1922,
-      "change": 11.68,
-      "amount": 236640789.0,
-      "amount_str": "2억",
+      "ticker": "Q570127",
+      "name": "한투 인버스2X코스피200선물 ETN",
+      "close": 47595,
+      "change": 8.4,
+      "amount": 157087290.0,
+      "amount_str": "1억",
       "market": "KOSDAQ",
       "theme_name": "기타",
       "sector_name": "기타",
@@ -1571,27 +1451,12 @@
       }
     },
     {
-      "ticker": "040160",
-      "name": "누리플렉스",
-      "close": 4095,
-      "change": 10.38,
-      "amount": 150278035.0,
-      "amount_str": "1억",
-      "market": "KOSDAQ",
-      "theme_name": "화폐/금융자동화기기(디지털화폐 등)",
-      "sector_name": "화폐/금융자동화기기(디지털화폐 등)",
-      "sector": {
-        "theme": "화폐/금융자동화기기(디지털화폐 등)",
-        "sector": "화폐/금융자동화기기(디지털화폐 등)"
-      }
-    },
-    {
-      "ticker": "193250",
-      "name": "링크드",
-      "close": 1561,
-      "change": -8.82,
-      "amount": 108919651.0,
-      "amount_str": "1억",
+      "ticker": "291230",
+      "name": "컴투스엔",
+      "close": 2000,
+      "change": -3.85,
+      "amount": 56935363.0,
+      "amount_str": "0억",
       "market": "KOSDAQ",
       "theme_name": "메타버스(Metaverse)",
       "sector_name": "메타버스(Metaverse)",
@@ -1601,11 +1466,11 @@
       }
     },
     {
-      "ticker": "Q580082",
-      "name": "KB 레버리지 반도체 TOP10 TR ETN",
-      "close": 12865,
-      "change": 9.96,
-      "amount": 37489520.0,
+      "ticker": "001070",
+      "name": "대한방직",
+      "close": 5790,
+      "change": 0.0,
+      "amount": 52628195.0,
       "amount_str": "0억",
       "market": "KOSDAQ",
       "theme_name": "기타",
@@ -1616,18 +1481,18 @@
       }
     },
     {
-      "ticker": "303030",
-      "name": "지니틱스",
-      "close": 1092,
-      "change": 3.21,
-      "amount": 19481527.0,
+      "ticker": "099390",
+      "name": "브레인즈컴퍼니",
+      "close": 3185,
+      "change": -1.39,
+      "amount": 4388935.0,
       "amount_str": "0억",
       "market": "KOSDAQ",
-      "theme_name": "삼성페이",
-      "sector_name": "삼성페이",
+      "theme_name": "AI 챗봇(챗GPT 등)",
+      "sector_name": "AI 챗봇(챗GPT 등)",
       "sector": {
-        "theme": "삼성페이",
-        "sector": "삼성페이"
+        "theme": "AI 챗봇(챗GPT 등)",
+        "sector": "AI 챗봇(챗GPT 등)"
       }
     }
   ]
